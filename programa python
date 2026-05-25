@@ -1,4 +1,8 @@
-# Matriz del menú
+# Nombre del estudiante: Juan Manuel Polo Aparicio
+# Grupo: 82
+# Programa: Fundamentos de Programación
+# Codigo fuente: autoría propia
+
 menu = [
     ["Hamburguesa", "Comida rápida", 15000],
     ["Pizza", "Comida rápida", 12000],
